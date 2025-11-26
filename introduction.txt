@@ -1,0 +1,12 @@
+INTRODUCTION
+
+The Online Retail Sales Database is a comprehensive SQL-based project designed to model the operational data of a modern e-commerce platform. In the digital age, online retail has become a cornerstone of the global economy, necessitating robust data management systems to handle the complex interactions between products, customers, orders, and logistics.
+
+This project aims to simulate a real-world scenario where data integrity, scalability, and performance are paramount. The database is designed to store and manage critical business entities such as:
+- Product catalogs with categorization.
+- Customer profiles and multiple addresses.
+- Order processing workflows from placement to delivery.
+- Payment transactions and status tracking.
+- Inventory management and stock control.
+
+The schema follows the Third Normal Form (3NF) to eliminate data redundancy and ensure referential integrity. By leveraging relational database concepts, this project provides a solid foundation for analyzing sales trends, customer behavior, and operational efficiency. It serves as a practical demonstration of advanced SQL capabilities, including complex joins, subqueries, and aggregation functions, making it an ideal resource for understanding enterprise-level database architecture.
